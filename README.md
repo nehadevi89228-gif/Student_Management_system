@@ -30,6 +30,10 @@ Student_Management_system/
 ├── README.md
 └── .gitignore
 
+## Project Screenshot
+
+![Student Management System](Screenshot%202026-12-29%20001327.png)
+
 ## How to Run
 
 **Compile:**
