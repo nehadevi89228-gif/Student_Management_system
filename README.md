@@ -17,6 +17,18 @@ A Student Management System developed using **C Programming Language**.
 - Structures
 - Functions
 - Header Files
+  
+## Project Structure
+
+Student_Management_system/
+│
+├── main.c
+├── student.c
+├── student.h
+├── file.c
+├── file.h
+├── README.md
+└── .gitignore
 
 ## How to Run
 
