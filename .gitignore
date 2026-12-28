@@ -1,3 +1,5 @@
 student.exe
 students.dat
+*.exe
+*.dat
 *.o
