@@ -1,27 +1,34 @@
-                                    Student Management System
-A Student management system developed using c launguage
+# Student Management System
 
-     Features
+A Student Management System developed using **C Programming Language**.
 
+## Features
 1. Add Student
-2. View Student
+2. View Students
 3. Search Student
-4. Update student
+4. Update Student
 5. Delete Student
 6. File Handling for Data Storage
 7. Input Validation
 
-    Technologies Used
+## Technologies Used
+- C Programming
+- File Handling
+- Structures
+- Functions
+- Header Files
 
-1. C Programming
-2. File Handling
-3. Structures
-4. Functions
-5. Header Files
+## How to Run
 
-     How To Run
+**Compile:**
+```bash
+gcc main.c student.c file.c -o student
+```
 
-Compile: gcc main.c student.c file.c -o student
-Run: .\student
+**Run (Windows PowerShell):**
+```powershell
+.\student
+```
 
-Author: Himalaya
+## Author
+**Himalaya**
